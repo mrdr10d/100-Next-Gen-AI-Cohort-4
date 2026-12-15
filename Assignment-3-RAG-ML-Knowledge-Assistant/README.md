@@ -1,5 +1,7 @@
 # Assignment 3: RAG, Machine Learning Knowledge Assistant
 
+> **AI assistance disclosure:** this work was prepared with the help of an AI assistant (Claude, by Anthropic). The notebooks were executed and their outputs checked against the written analysis.
+
 A Retrieval-Augmented Generation system over *Introduction to Machine Learning with Python* (Müller & Guido). It answers ML/DL questions using only passages retrieved from the book, with page citations.
 
 **File:** `RAG_ML_Knowledge_Assistant.ipynb`

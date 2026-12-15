@@ -1,5 +1,7 @@
 # Generative AI Cohort: Assignments
 
+> **AI assistance disclosure:** this work was prepared with the help of an AI assistant (Claude, by Anthropic). The notebooks were executed and their outputs checked against the written analysis.
+
 | # | Assignment | Folder | Main file |
 |---|---|---|---|
 | 1 | Diabetes Prediction using Machine Learning | [`Assignment-1-Diabetes-Prediction`](Assignment-1-Diabetes-Prediction) | `Diabetes_Prediction.ipynb` |

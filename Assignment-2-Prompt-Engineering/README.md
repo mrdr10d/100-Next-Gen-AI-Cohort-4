@@ -1,5 +1,7 @@
 # Assignment 2: Prompt Engineering on Real-World Scenarios
 
+> **AI assistance disclosure:** this work was prepared with the help of an AI assistant (Claude, by Anthropic). The notebooks were executed and their outputs checked against the written analysis.
+
 `Assignment_2_Prompt_Engineering.md` answers all 13 questions. Each answer contains:
 1. the **full, usable prompt** (placeholders in `{braces}`),
 2. **why this structure**, **why this technique** (zero-shot / few-shot / CoT / controlled reasoning), and the **failure modes prevented**,

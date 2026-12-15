@@ -1,5 +1,7 @@
 # Assignment 1: Diabetes Prediction using Machine Learning
 
+> **AI assistance disclosure:** this work was prepared with the help of an AI assistant (Claude, by Anthropic). The notebooks were executed and their outputs checked against the written analysis.
+
 End-to-end classification pipeline on the Pima diabetes dataset (768 patients, 8 features, target `Outcome`).
 
 **Files:** `Diabetes_Prediction.ipynb` (solution with outputs), `diabetes.csv` (dataset), `requirements.txt`.
